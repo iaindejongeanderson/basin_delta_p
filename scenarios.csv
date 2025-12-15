@@ -1,0 +1,5 @@
+Scenario,Injection Depth (m)0,Formation Temperature C,P_initial (bar),P_final (bar),P_well (bar),Injectivity (m3/day/bar),"Pressure constraint factor, A"
+SO,1000,35,108,110,138,120,1
+MC,1800,63,200,230.2,250,80,15
+DC,2500,88,290,390.7,380,40,50
+DO,2800,98,319,380,380,30,2
